@@ -13,6 +13,5 @@ for wp in program:
 print(distance)
 
 dct = Counter(program)
-print(1)
 res = dct["r"] * 6 + 5 * 5 + sum([(dct[wp] - 1) * 6 for wp in set(pattern) - {"r"}])
 print(res)
