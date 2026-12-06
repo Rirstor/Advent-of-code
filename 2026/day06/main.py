@@ -48,7 +48,7 @@ def triangulate(target, centers):
 for id_n,n in enumerate(G.nodes):
     res = triangulate("2026", centers)
     if len(res) <=1:
-        print(res, n)
+        print(res, n, len(center))
         break
     else:
         res = triangulate(n, centers)
